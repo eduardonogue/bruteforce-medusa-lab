@@ -1,0 +1,23 @@
+Medusa v2.3 [http://www.foofus.net] (C) JoMo-Kun / Foofus Networks <jmk@foofus.net>
+
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 0 complete) User: msfadmin (1 of 4, 0 complete) Password: msfadmin (1 of 5 complete)
+ACCOUNT FOUND: [ftp] Host: 192.168.56.101 User: msfadmin Password: msfadmin [SUCCESS]
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 0 complete) User: msfadmin (1 of 4, 0 complete) Password: 123456 (2 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 0 complete) User: msfadmin (1 of 4, 0 complete) Password: password (3 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 0 complete) User: msfadmin (1 of 4, 0 complete) Password: admin (4 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 0 complete) User: msfadmin (1 of 4, 0 complete) Password: toor (5 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 1 complete) User: admin (2 of 4, 1 complete) Password: msfadmin (1 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 1 complete) User: admin (2 of 4, 1 complete) Password: 123456 (2 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 1 complete) User: admin (2 of 4, 1 complete) Password: password (3 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 1 complete) User: admin (2 of 4, 1 complete) Password: admin (4 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 1 complete) User: admin (2 of 4, 1 complete) Password: toor (5 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 2 complete) User: root (3 of 4, 2 complete) Password: msfadmin (1 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 2 complete) User: root (3 of 4, 2 complete) Password: 123456 (2 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 2 complete) User: root (3 of 4, 2 complete) Password: password (3 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 2 complete) User: root (3 of 4, 2 complete) Password: admin (4 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 2 complete) User: root (3 of 4, 2 complete) Password: toor (5 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 3 complete) User: user (4 of 4, 3 complete) Password: msfadmin (1 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 3 complete) User: user (4 of 4, 3 complete) Password: 123456 (2 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 3 complete) User: user (4 of 4, 3 complete) Password: password (3 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 3 complete) User: user (4 of 4, 3 complete) Password: admin (4 of 5 complete)
+ACCOUNT CHECK: [ftp] Host: 192.168.56.101 (1 of 1, 3 complete) User: user (4 of 4, 3 complete) Password: toor (5 of 5 complete)
